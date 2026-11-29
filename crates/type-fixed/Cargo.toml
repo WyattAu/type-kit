@@ -19,8 +19,10 @@ iai-callgrind.workspace = true
 [lints]
 workspace = true
 
+[package.metadata.layers]
+tier = "L0" # zero estate deps: leaf position, per the A0 survey
+
 [package.metadata.notes]
-layer = "L1"
 hot-path = "no panics, no allocation, no syscalls, no_std, no runtime deps"
 rounding = "Round is always an explicit argument; there is no global default"
 oracle = "src/oracle.rs is the forever-reference for differential testing"
