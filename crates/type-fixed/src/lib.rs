@@ -33,6 +33,9 @@ use core::fmt;
 
 pub mod oracle;
 
+#[cfg(kani)]
+mod verify;
+
 mod bits;
 
 use bits::widen;
