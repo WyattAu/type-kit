@@ -40,6 +40,11 @@ jobs:
   kani:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      # The committed .cargo/config.toml pins an absolute workstation
+      # target-dir absent on runners; CARGO_TARGET_DIR outranks it in
+      # cargo's precedence, keeping verification inside the workspace.
+      CARGO_TARGET_DIR: ${{ github.workspace }}/kani-target
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
