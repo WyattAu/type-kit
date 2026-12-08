@@ -1,10 +1,10 @@
 # type-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Fixed-point decimals with explicit rounding policy. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [type-fixed](https://docs.rs/type-fixed): v?, 
+- [type-fixed](https://docs.rs/type-fixed): v0.1.0, Fixed-point decimals with explicit rounding policy
 
 ## Docs
 
