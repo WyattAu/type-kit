@@ -29,5 +29,5 @@ multiple_crate_versions = "allow"
 
 [workspace.dependencies]
 proptest = "1"
-iai-callgrind = "0.14"
+iai-callgrind = "0.16"
 loom = "0.7"
